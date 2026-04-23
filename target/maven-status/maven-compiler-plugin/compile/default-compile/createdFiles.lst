@@ -1,0 +1,10 @@
+br\edu\utfpr\td\tsi\CarregadorJson.class
+br\edu\utfpr\td\tsi\model\Aluno.class
+br\edu\utfpr\td\tsi\model\Orientacao.class
+br\edu\utfpr\td\tsi\OrientacaoRepository.class
+br\edu\utfpr\td\tsi\CarregadorMongo.class
+br\edu\utfpr\td\tsi\ExtratorJson$1.class
+br\edu\utfpr\td\tsi\model\Trabalho.class
+br\edu\utfpr\td\tsi\TransformadorJson.class
+br\edu\utfpr\td\tsi\Main.class
+br\edu\utfpr\td\tsi\ExtratorJson.class
